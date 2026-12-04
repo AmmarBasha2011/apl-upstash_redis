@@ -1,0 +1,20 @@
+{
+  "name": "upstash_redis",
+  "package": "upstash-redis",
+  "version": "1.0.0",
+  "title": "مكتبة upstash_redis — مكتبة upstash_redis للغة APL للغة APL",
+  "description": "مكتبة upstash_redis للغة APL. كلمات عربية للغة APL تلف حزمة upstash_redis.",
+  "entry": "upstash_redis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "upstash-redis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "upstash_redis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-upstash_redis"
+}
