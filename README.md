@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة upstash_redis للغة APL
 
 مكتبة upstash_redis للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `upstash_redis`.
